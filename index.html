@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#101a2f" />
+  <link rel="icon" href="data:," />
+  <title>Whiskerwave — Rooftop Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <div id="game-canvas" aria-label="3D game arena"></div>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>WHISKERWAVE</strong><small>ROOFTOP RUN</small></div></div>
+      <div class="level-chip"><span class="live-dot"></span> LEVEL 03 <b>·</b> THE FLOODLINE</div>
+      <button class="sound-button" id="sound-toggle" aria-label="Toggle sound">♫ <span>SOUND ON</span></button>
+    </header>
+    <section class="hud" id="hud" aria-live="polite">
+      <div class="hud-block objective"><span class="hud-label">DELIVERY</span><div class="treat-count"><span class="fish-icon">◈</span><strong id="treat-count">0</strong><span class="count-total">/ 5</span></div><div class="progress-track"><i id="progress-fill"></i></div></div>
+      <div class="hud-block pulse-hud"><span class="hud-label">PURR PULSE <span class="keycap">E</span></span><div class="pulse-meter"><i id="pulse-fill"></i></div><small id="pulse-status">COLLECT A BELL TO CHARGE</small></div>
+      <div class="hud-block lives"><span class="hud-label">NINE LIVES</span><div id="lives-icons">♥ ♥ ♥</div></div>
+    </section>
+    <div class="storm-banner" id="storm-banner"><span class="storm-icon">↗</span><span id="storm-text">HIGH TIDE IN <b>18</b></span><div class="storm-track"><i id="storm-fill"></i></div></div>
+    <div id="toast" class="toast"></div>
+    <div class="mobile-controls" id="mobile-controls">
+      <div class="dpad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div>
+      <button class="touch-pulse" id="touch-pulse">PULSE<br><small>READY</small></button>
+    </div>
+    <section class="overlay" id="intro-overlay">
+      <div class="intro-card">
+        <div class="eyebrow"><span></span> A ROOFTOP RESCUE</div>
+        <h1>THE<br><em>FLOODLINE</em></h1>
+        <p class="intro-copy">The storm's rolling in. Snag the fish snacks, outfox the dock dogs, and get back to the bell tower before the rooftops disappear.</p>
+        <div class="briefing">
+          <div class="brief-item"><span class="brief-icon">🐟</span><div><b>5 fish snacks</b><small>Bring every last one home</small></div></div>
+          <div class="brief-item"><span class="brief-icon">◉</span><div><b>Purr Pulse</b><small>Ring a bell, then press E to blast</small></div></div>
+        </div>
+        <button id="start-button" class="primary-button">START THE RUN <span>→</span></button>
+        <div class="controls-note"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE <i>·</i> <kbd>SPACE</kbd> POUNCE <i>·</i> <kbd>E</kbd> PULSE</div>
+      </div>
+      <div class="card-orbit orbit-one"></div><div class="card-orbit orbit-two"></div>
+    </section>
+    <section class="overlay hidden" id="end-overlay">
+      <div class="intro-card end-card"><div class="eyebrow" id="end-eyebrow"><span></span> RUN COMPLETE</div><h1 id="end-title">NICE<br><em>WORK!</em></h1><p class="intro-copy" id="end-copy"></p><div class="result-line"><span>FISH DELIVERED</span><b id="result-score">0 / 5</b></div><button id="restart-button" class="primary-button">RUN IT BACK <span>↻</span></button></div>
+    </section>
+    <div class="corner-note">A LITTLE GAME ABOUT BIG PAWS <span>✦</span></div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

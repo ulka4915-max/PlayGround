@@ -16,3 +16,14 @@
 - 👤 [Explore the creator's projects](https://go.ondev.store/ulka4915-max).
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 <!-- omgithub:readme:end -->
+
+## Whiskerwave: Rooftop Run
+
+A bite-sized 3D rooftop adventure: collect all five fish snacks, dodge the dock dogs, and return to the bell tower before the floodline surges.
+
+- **Move:** WASD / arrow keys (touch D-pad on phones)
+- **Pounce:** Space
+- **Purr Pulse:** E when charged by a floating bell (touch Pulse button on phones)
+- **Win:** Deliver all five snacks at the glowing bell tower. Avoid the blue puddles during high tide.
+
+Open `index.html` from a local web server to play. The game uses Three.js from jsDelivr.
